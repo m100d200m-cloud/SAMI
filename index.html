@@ -105,15 +105,16 @@ nav a:hover{color:var(--navy)}
   text-align:right;
 }
 .logo-frame{
-  width:54px;height:54px;flex-shrink:0;
-  border-radius:15px;
+  width:56px;height:56px;flex-shrink:0;
+  border-radius:16px;
   overflow:hidden;
   border:1.5px solid var(--gold);
-  background:var(--navy);
+  background:linear-gradient(145deg,#0f2942,#1b3f63);
   display:grid;
   place-items:center;
+  box-shadow:0 8px 20px rgba(15,41,66,0.16);
 }
-.logo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.logo-frame svg{width:100%;height:100%;display:block}
 
 .brand-text strong{display:block;font-size:15px;font-weight:900;color:var(--navy);line-height:1.25}
 .brand-text .ref-no{
@@ -130,13 +131,9 @@ nav a:hover{color:var(--navy)}
   gap:8px;
   background:var(--surface-2);
   border:1px solid var(--line);
-  padding:4px 10px 4px 5px;
+  padding:6px 12px;
   border-radius:999px;
   cursor:pointer;
-}
-.owner-badge img{
-  width:34px;height:34px;border-radius:50%;
-  object-fit:cover;border:1.5px solid var(--gold);
 }
 .owner-badge span{font-size:12px;font-weight:800;color:var(--navy)}
 
@@ -182,8 +179,7 @@ nav a:hover{color:var(--navy)}
   border-bottom:1px solid var(--line);
 }
 .hero-inner{
-  max-width:1180px;margin:auto;
-  display:grid;grid-template-columns:1.25fr 0.85fr;gap:28px;align-items:center;
+  max-width:960px;margin:auto;
 }
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;
@@ -196,8 +192,8 @@ nav a:hover{color:var(--navy)}
   font-weight:900;line-height:1.35;
   margin:14px 0 12px;color:var(--navy);
 }
-.hero p.lead{color:var(--muted);font-size:15px;margin:0 0 22px;max-width:600px}
-.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.hero p.lead{color:var(--muted);font-size:15px;margin:0 0 22px;max-width:680px}
+.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
 
 .gov-options-grid{
   display:grid;
@@ -219,38 +215,6 @@ nav a:hover{color:var(--navy)}
 .gov-option-card:hover{transform:translateY(-2px);border-color:var(--gold)}
 .gov-option-card small{color:#8f6923;font-weight:800;font-size:11px}
 .gov-option-card b{color:var(--navy);font-size:13.5px}
-
-.corner-profile-card{
-  background:#ffffff;
-  border:1px solid var(--line);
-  border-top:4px solid var(--navy);
-  border-radius:var(--radius);
-  padding:22px;
-  box-shadow:var(--shadow);
-}
-.corner-header{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-  margin-bottom:12px;
-}
-.corner-header .kicker{
-  display:inline-block;
-  font-size:11px;font-weight:800;
-  color:#8f6923;background:#fef9ec;
-  border:1px solid rgba(180,138,60,0.35);
-  padding:2px 10px;border-radius:999px;
-  margin-bottom:6px;
-}
-.corner-header h3{margin:0;font-size:18px;font-weight:900;color:var(--navy)}
-.portrait-frame{
-  width:84px;height:84px;border-radius:16px;
-  overflow:hidden;border:2px solid var(--gold);
-  flex-shrink:0;background:var(--surface-2);
-}
-.portrait-frame img{width:100%;height:100%;object-fit:cover;display:block}
-.corner-profile-card p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.75}
 
 .wrap{max-width:1180px;margin:auto;padding:56px 24px}
 .section-head{
@@ -376,7 +340,7 @@ footer{
 .modal.show{display:grid;place-items:center}
 .modal-box{
   background:#ffffff;border:1px solid var(--line);border-radius:20px;
-  padding:26px;width:min(560px,100%);max-height:92vh;overflow:auto;
+  padding:26px;width:min(580px,100%);max-height:92vh;overflow:auto;
   box-shadow:0 24px 60px rgba(15,23,42,0.18);
 }
 .modal-box h2{margin:0 0 6px;font-size:20px;color:var(--navy)}
@@ -410,14 +374,24 @@ footer{
 
 .chat-box{
   background:var(--bg);border:1px solid var(--line);border-radius:14px;
-  padding:14px;max-height:240px;overflow-y:auto;display:grid;gap:8px;
+  padding:14px;max-height:260px;overflow-y:auto;display:grid;gap:8px;
   margin-bottom:12px;
 }
 .chat-msg{
   background:#ffffff;border:1px solid var(--line-soft);border-radius:10px;
-  padding:8px 12px;font-size:13px;
+  padding:10px 12px;font-size:13px;
 }
-.chat-msg small{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.chat-msg small{display:block;color:var(--muted);font-size:11px;margin-bottom:4px;font-weight:700}
+.chat-file-link{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:6px;padding:6px 10px;border-radius:8px;
+  background:#fef9ec;border:1px solid rgba(180,138,60,0.4);
+  color:var(--navy);font-size:12px;font-weight:700;text-decoration:underline;
+}
+.chat-attach-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  margin-bottom:10px;flex-wrap:wrap;
+}
 
 .admin{display:none;min-height:100vh;background:var(--bg)}
 .admin.active{display:block}
@@ -441,7 +415,6 @@ footer{
 .err-text{color:var(--danger);font-size:12px;font-weight:700;display:none;margin-top:4px}
 
 @media(max-width:980px){
-  .hero-inner{grid-template-columns:1fr}
   .grid,.gov-options-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:760px){
@@ -484,62 +457,50 @@ footer{
     <div class="brand-group">
       <button type="button" class="logo-btn" onclick="openModal('credentialsModal')" title="عرض الاعتمادات والشهادات">
         <span class="logo-frame">
-          <img src="image_generation_content/14555530936900186600" alt="شعار الاستشارات الإدارية">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#cfa349" stroke-width="2"/>
+            <path d="M18 22h28M32 22v22M20 44h24" stroke="#f3d58d" stroke-width="2.2" stroke-linecap="round"/>
+            <text x="32" y="38" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-size="14" font-weight="900">SM</text>
+          </svg>
         </span>
         <span class="brand-text">
-          <strong>استشارات إدارية</strong>
+          <strong>سامي المرضي · استشارات إدارية</strong>
           <span class="ref-no">FL-609311436</span>
-          <small>اضغط لعرض الاعتمادات الرسمية</small>
+          <small>اضغط لعرض الاعتمادات والشهادات</small>
         </span>
       </button>
 
       <div class="owner-badge" onclick="openModal('credentialsModal')">
-        <img src="image_generation_content/5799653067787016455" alt="سامي المرضي">
-        <span>سامي المرضي</span>
+        <span>الاعتمادات والشهادات</span>
       </div>
     </div>
   </header>
 
   <section class="hero" id="home">
     <div class="hero-inner">
-      <div>
-        <span class="eyebrow">منصة رسمية معتمدة · FL-609311436</span>
-        <h1>الاستشارات الإدارية وتطوير الموارد البشرية</h1>
-        <p class="lead">خدمات مهنية وهياكل تنظيمية وأنظمة موارد بشرية وفق معايير الجودة والاعتماد المؤسسي.</p>
+      <span class="eyebrow">منصة رسمية معتمدة · FL-609311436</span>
+      <h1>الاستشارات الإدارية وتطوير الموارد البشرية</h1>
+      <p class="lead">خدمات مهنية وهياكل تنظيمية وأنظمة موارد بشرية وفق معايير الجودة والاعتماد المؤسسي.</p>
 
-        <div class="hero-buttons">
-          <a class="btn navy-btn" href="#shop">المتجر والمنتجات</a>
-          <button type="button" class="btn outline" onclick="openModal('credentialsModal')">الاعتمادات والشهادات</button>
-          <button type="button" class="btn gold" onclick="openPayInvoiceModal()">الدفع الإلكتروني</button>
-        </div>
-
-        <div class="gov-options-grid">
-          <button type="button" class="gov-option-card" onclick="openModal('credentialsModal')">
-            <small>01 · الاعتمادات</small>
-            <b>الشهادات والزمالات الدولية</b>
-          </button>
-          <a href="#shop" class="gov-option-card">
-            <small>02 · المتجر</small>
-            <b>المنتجات والأنظمة المعتمدة</b>
-          </a>
-          <a href="#custom-request" class="gov-option-card">
-            <small>03 · الطلبات</small>
-            <b>تقديم طلب منتج وملف PDF</b>
-          </a>
-        </div>
+      <div class="hero-buttons">
+        <a class="btn navy-btn" href="#shop">المتجر والمنتجات</a>
+        <button type="button" class="btn outline" onclick="openModal('credentialsModal')">الاعتمادات والشهادات</button>
+        <button type="button" class="btn gold" onclick="openPayInvoiceModal()">الدفع الإلكتروني</button>
       </div>
 
-      <div class="corner-profile-card">
-        <div class="corner-header">
-          <div>
-            <span class="kicker">الاستشارات الإدارية</span>
-            <h3>سامي المرضي</h3>
-          </div>
-          <div class="portrait-frame">
-            <img src="image_generation_content/5799653067787016455" alt="سامي المرضي">
-          </div>
-        </div>
-        <p>خبرة في أنظمة الموارد البشرية الحديثة أكثر من 25 سنة مهتم بتطوير وتدريب موظفي الموارد البشرية</p>
+      <div class="gov-options-grid">
+        <button type="button" class="gov-option-card" onclick="openModal('credentialsModal')">
+          <small>01 · الاعتمادات</small>
+          <b>الشهادات والزمالات الدولية</b>
+        </button>
+        <a href="#shop" class="gov-option-card">
+          <small>02 · المتجر</small>
+          <b>المنتجات والأنظمة المعتمدة</b>
+        </a>
+        <a href="#custom-request" class="gov-option-card">
+          <small>03 · الطلبات</small>
+          <b>تقديم طلب منتج وملف PDF</b>
+        </a>
       </div>
     </div>
   </section>
@@ -569,7 +530,7 @@ footer{
 
     <div id="staffOrdersPanel" class="staff-panel">
       <h3>طلبات المنتجات الواردة</h3>
-      <p class="muted">متابعة الطلبات وفتح شات أو استلام الخدمة وتسجيل اسم المستلم.</p>
+      <p class="muted">متابعة الطلبات وفتح شات مع إرسال الملفات أو استلام الخدمة وتسجيل اسم المستلم.</p>
       <div class="table-wrap" style="margin-top:14px;">
         <table class="table">
           <thead>
@@ -669,12 +630,14 @@ footer{
       <div>
         <div class="brand-group" style="margin-bottom:10px;">
           <span class="logo-frame" style="width:50px;height:50px;">
-            <img src="image_generation_content/14555530936900186600" alt="شعار الاستشارات الإدارية">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#cfa349" stroke-width="2"/>
+              <text x="32" y="38" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-size="14" font-weight="900">SM</text>
+            </svg>
           </span>
           <span class="brand-text">
-            <strong style="color:#fff;">استشارات إدارية</strong>
+            <strong style="color:#fff;">سامي المرضي · استشارات إدارية</strong>
             <span class="ref-no">FL-609311436</span>
-            <small style="color:#cbd5e1;">سامي المرضي</small>
           </span>
         </div>
         <p>خبرة في أنظمة الموارد البشرية الحديثة أكثر من 25 سنة مهتم بتطوير وتدريب موظفي الموارد البشرية</p>
@@ -936,15 +899,24 @@ footer{
     <button type="button" class="close" onclick="closeModal('chatModal')">إغلاق ✕</button>
     <h2 id="chatTitle">شات الطلب</h2>
     <div id="chatMessages" class="chat-box"></div>
+
+    <div class="chat-attach-bar">
+      <label class="btn outline" style="padding:7px 12px;font-size:12px;cursor:pointer;">
+        📎 إرفاق ملف
+        <input id="chatFileInput" type="file" style="display:none;" onchange="handleChatFileSelect(event)">
+      </label>
+      <span id="chatSelectedFile" class="muted">لم يتم اختيار ملف</span>
+    </div>
+
     <form onsubmit="sendChatMessage(event)" style="display:flex;gap:8px;">
-      <input id="chatInput" required placeholder="اكتب رسالتك..." style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);">
+      <input id="chatInput" placeholder="اكتب رسالتك أو أرفق ملفاً..." style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);">
       <button class="btn gold" type="submit">إرسال</button>
     </form>
   </div>
 </div>
 
 <script>
-const DEFAULT_AVATAR = "image_generation_content/5799653067787016455";
+const DEFAULT_AVATAR = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><rect width="120" height="120" rx="60" fill="#0f2942"/><circle cx="60" cy="46" r="20" fill="#cfa349"/><path d="M24 98c4-18 18-28 36-28s32 10 36 28" fill="#f8fafc"/></svg>');
 const memoryStore = {};
 
 function safeGet(key, fallback){
@@ -979,6 +951,8 @@ let cartItems = safeGet('order_cart', []);
 let tempAvatarData = '';
 let tempAuthPdfName = '';
 let tempAuthPdfData = '';
+let tempChatFileName = '';
+let tempChatFileData = '';
 let selectedProvider = 'Google';
 let activeChatOrderIndex = null;
 
@@ -1600,9 +1574,31 @@ function openOrderChat(index){
   const order = customOrders[index];
   if(!order) return;
   activeChatOrderIndex = index;
+  tempChatFileName = '';
+  tempChatFileData = '';
+  const fileInp = document.getElementById('chatFileInput');
+  if(fileInp) fileInp.value = '';
+  document.getElementById('chatSelectedFile').textContent = 'لم يتم اختيار ملف';
   document.getElementById('chatTitle').textContent = 'شات الطلب: ' + order.product;
   renderChatMessages();
   openModal('chatModal');
+}
+
+function handleChatFileSelect(e){
+  const file = e.target.files && e.target.files[0];
+  if(!file){
+    tempChatFileName = '';
+    tempChatFileData = '';
+    document.getElementById('chatSelectedFile').textContent = 'لم يتم اختيار ملف';
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = function(ev){
+    tempChatFileName = file.name;
+    tempChatFileData = ev.target.result;
+    document.getElementById('chatSelectedFile').textContent = 'ملف مرفق: ' + file.name;
+  };
+  reader.readAsDataURL(file);
 }
 
 function renderChatMessages(){
@@ -1610,15 +1606,22 @@ function renderChatMessages(){
   const order = customOrders[activeChatOrderIndex];
   const msgs = (order && order.chats) || [];
   if(!msgs.length){
-    box.innerHTML = '<div class="muted" style="text-align:center;">بدء محادثة جديدة لهذا الطلب.</div>';
+    box.innerHTML = '<div class="muted" style="text-align:center;">بدء محادثة جديدة لهذا الطلب. يمكنك إرسال رسائل أو ملفات.</div>';
     return;
   }
-  box.innerHTML = msgs.map(m => `
-    <div class="chat-msg">
-      <small>${escapeHtml(m.sender)}</small>
-      <div>${escapeHtml(m.text)}</div>
-    </div>
-  `).join('');
+  box.innerHTML = msgs.map(m => {
+    const fileHtml = m.fileData
+      ? `<div><a class="chat-file-link" href="${m.fileData}" download="${escapeHtml(m.fileName || 'file')}">📎 تحميل الملف: ${escapeHtml(m.fileName || 'ملف')}</a></div>`
+      : '';
+    const textHtml = m.text ? `<div>${escapeHtml(m.text)}</div>` : '';
+    return `
+      <div class="chat-msg">
+        <small>${escapeHtml(m.sender)}</small>
+        ${textHtml}
+        ${fileHtml}
+      </div>
+    `;
+  }).join('');
   box.scrollTop = box.scrollHeight;
 }
 
@@ -1627,16 +1630,26 @@ function sendChatMessage(e){
   if(activeChatOrderIndex === null || !customOrders[activeChatOrderIndex]) return;
   const inp = document.getElementById('chatInput');
   const text = inp.value.trim();
-  if(!text) return;
+  if(!text && !tempChatFileData){
+    alert('اكتب رسالة أو أرفق ملفاً قبل الإرسال.');
+    return;
+  }
   if(!Array.isArray(customOrders[activeChatOrderIndex].chats)){
     customOrders[activeChatOrderIndex].chats = [];
   }
   customOrders[activeChatOrderIndex].chats.push({
     sender: currentUser ? currentUser.name : 'موظف',
-    text
+    text: text,
+    fileName: tempChatFileName,
+    fileData: tempChatFileData
   });
   safeSet('custom_orders', customOrders);
   inp.value = '';
+  tempChatFileName = '';
+  tempChatFileData = '';
+  const fileInp = document.getElementById('chatFileInput');
+  if(fileInp) fileInp.value = '';
+  document.getElementById('chatSelectedFile').textContent = 'لم يتم اختيار ملف';
   renderChatMessages();
 }
 
