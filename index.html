@@ -22,7 +22,7 @@
   --gold-bright:#cfa349;
   --gold-ink:#ffffff;
   --danger:#dc2626;
-  --shadow:0 14px 36px rgba(15,23,42,0.07);
+  --shadow:0 12px 30px rgba(15,23,42,0.06);
   --radius:18px;
 }
 
@@ -31,9 +31,7 @@ html{scroll-behavior:smooth}
 body{
   margin:0;
   font-family:'Cairo',Tahoma,Arial,sans-serif;
-  background:radial-gradient(circle at 90% 0%,rgba(207,163,73,0.08),transparent 38%),
-             radial-gradient(circle at 12% 18%,rgba(15,41,66,0.05),transparent 42%),
-             var(--bg);
+  background:var(--bg);
   color:var(--ink);
   line-height:1.8;
   overflow-x:hidden;
@@ -59,16 +57,15 @@ header{
   position:sticky;
   top:0;
   z-index:20;
-  background:rgba(255,255,255,0.96);
-  backdrop-filter:blur(14px);
-  -webkit-backdrop-filter:blur(14px);
-  border-bottom:2px solid rgba(180,138,60,0.25);
+  background:rgba(255,255,255,0.97);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
   padding:12px 6%;
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:16px;
-  box-shadow:0 6px 24px rgba(15,23,42,0.05);
+  box-shadow:0 4px 18px rgba(15,23,42,0.04);
 }
 
 .actions{
@@ -83,18 +80,13 @@ nav{
   order:2;
   display:flex;
   align-items:center;
-  gap:20px;
+  gap:22px;
   font-size:13px;
   font-weight:700;
   color:var(--muted);
 }
-nav a{position:relative;padding:4px 0;transition:color .2s}
+nav a{padding:4px 0;transition:color .2s}
 nav a:hover{color:var(--navy)}
-nav a::after{
-  content:"";position:absolute;right:0;bottom:0;width:0;height:2px;
-  background:var(--gold);transition:width .25s ease;
-}
-nav a:hover::after{width:100%}
 
 .brand-group{
   order:3;
@@ -113,17 +105,14 @@ nav a:hover::after{width:100%}
   text-align:right;
 }
 .logo-frame{
-  width:56px;height:56px;flex-shrink:0;
-  border-radius:16px;
+  width:54px;height:54px;flex-shrink:0;
+  border-radius:15px;
   overflow:hidden;
   border:1.5px solid var(--gold);
   background:var(--navy);
   display:grid;
   place-items:center;
-  box-shadow:0 8px 20px rgba(15,41,66,0.16);
-  transition:transform .2s ease;
 }
-.logo-btn:hover .logo-frame{transform:scale(1.03)}
 .logo-frame img{width:100%;height:100%;object-fit:cover;display:block}
 
 .brand-text strong{display:block;font-size:15px;font-weight:900;color:var(--navy);line-height:1.25}
@@ -143,6 +132,7 @@ nav a:hover::after{width:100%}
   border:1px solid var(--line);
   padding:4px 10px 4px 5px;
   border-radius:999px;
+  cursor:pointer;
 }
 .owner-badge img{
   width:34px;height:34px;border-radius:50%;
@@ -154,15 +144,13 @@ nav a:hover::after{width:100%}
   border:0;border-radius:12px;padding:10px 15px;
   cursor:pointer;font-weight:700;font-size:13px;
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  transition:transform .18s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease;
+  transition:transform .16s ease,background .2s ease;
 }
 .btn:hover{transform:translateY(-1px)}
-.btn:active{transform:translateY(0)}
 .btn:disabled{opacity:0.55;cursor:not-allowed;transform:none}
 .gold{
   background:linear-gradient(135deg,var(--gold-bright),var(--gold));
   color:var(--gold-ink);
-  box-shadow:0 8px 20px rgba(180,138,60,0.22);
 }
 .navy-btn{background:var(--navy);color:#ffffff}
 .outline{background:#ffffff;border:1px solid var(--line);color:var(--navy)}
@@ -195,7 +183,7 @@ nav a:hover::after{width:100%}
 }
 .hero-inner{
   max-width:1180px;margin:auto;
-  display:grid;grid-template-columns:1.18fr 1.02fr;gap:32px;align-items:start;
+  display:grid;grid-template-columns:1.25fr 0.85fr;gap:28px;align-items:center;
 }
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;
@@ -204,12 +192,12 @@ nav a:hover::after{width:100%}
   color:#8f6923;font-size:12px;font-weight:800;
 }
 .hero h1{
-  font-size:clamp(30px,4vw,46px);
+  font-size:clamp(28px,4vw,44px);
   font-weight:900;line-height:1.35;
   margin:14px 0 12px;color:var(--navy);
 }
 .hero p.lead{color:var(--muted);font-size:15px;margin:0 0 22px;max-width:600px}
-.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
 
 .gov-options-grid{
   display:grid;
@@ -224,20 +212,13 @@ nav a:hover::after{width:100%}
   padding:14px;
   text-align:right;
   cursor:pointer;
-  box-shadow:0 8px 22px rgba(15,23,42,0.04);
-  transition:all .2s ease;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  gap:6px;
+  box-shadow:var(--shadow);
+  transition:transform .18s ease,border-color .2s ease;
+  display:flex;flex-direction:column;gap:4px;
 }
-.gov-option-card:hover{
-  transform:translateY(-2px);
-  border-color:var(--gold);
-  background:#fffdf7;
-}
+.gov-option-card:hover{transform:translateY(-2px);border-color:var(--gold)}
 .gov-option-card small{color:#8f6923;font-weight:800;font-size:11px}
-.gov-option-card b{color:var(--navy);font-size:13.5px;line-height:1.4}
+.gov-option-card b{color:var(--navy);font-size:13.5px}
 
 .corner-profile-card{
   background:#ffffff;
@@ -247,14 +228,14 @@ nav a:hover::after{width:100%}
   padding:22px;
   box-shadow:var(--shadow);
 }
-.corner-top{
+.corner-header{
   display:flex;
-  gap:16px;
-  align-items:flex-start;
+  align-items:center;
   justify-content:space-between;
+  gap:14px;
+  margin-bottom:12px;
 }
-.corner-info{flex:1}
-.corner-info .kicker{
+.corner-header .kicker{
   display:inline-block;
   font-size:11px;font-weight:800;
   color:#8f6923;background:#fef9ec;
@@ -262,57 +243,14 @@ nav a:hover::after{width:100%}
   padding:2px 10px;border-radius:999px;
   margin-bottom:6px;
 }
-.corner-info h3{margin:0 0 6px;font-size:18px;font-weight:900;color:var(--navy)}
-.corner-info p{margin:0;font-size:13px;color:var(--muted);line-height:1.7}
-
-.portrait-side{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:10px;
-  flex-shrink:0;
-}
+.corner-header h3{margin:0;font-size:18px;font-weight:900;color:var(--navy)}
 .portrait-frame{
-  width:96px;height:96px;border-radius:16px;
+  width:84px;height:84px;border-radius:16px;
   overflow:hidden;border:2px solid var(--gold);
-  background:var(--surface-2);
+  flex-shrink:0;background:var(--surface-2);
 }
 .portrait-frame img{width:100%;height:100%;object-fit:cover;display:block}
-
-.barcode-slot{
-  width:96px;height:96px;
-  border:1.5px dashed rgba(15,41,66,0.28);
-  border-radius:12px;
-  background:var(--bg);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:6px;
-  color:var(--muted);
-  font-size:10px;
-  font-weight:700;
-}
-.barcode-below{
-  margin-top:14px;
-  border:1.5px dashed rgba(15,41,66,0.25);
-  border-radius:14px;
-  background:var(--bg);
-  padding:14px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-}
-.barcode-below strong{display:block;font-size:12.5px;color:var(--navy)}
-.barcode-below small{display:block;font-size:11px;color:var(--muted)}
-.qr-box{
-  width:68px;height:68px;border-radius:10px;
-  background:#ffffff;border:1px solid var(--line);
-  display:grid;place-items:center;flex-shrink:0;
-  font-size:10px;font-weight:800;color:var(--navy);
-}
+.corner-profile-card p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.75}
 
 .wrap{max-width:1180px;margin:auto;padding:56px 24px}
 .section-head{
@@ -328,9 +266,9 @@ nav a:hover::after{width:100%}
   background:#ffffff;border:1px solid var(--line);border-radius:var(--radius);
   padding:24px;box-shadow:var(--shadow);
   display:flex;flex-direction:column;justify-content:space-between;
-  transition:transform .2s ease,border-color .2s ease;
+  transition:transform .18s ease,border-color .2s ease;
 }
-.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.card:hover{transform:translateY(-2px);border-color:var(--gold)}
 .service-card{border-top:3px solid var(--navy)}
 .card-top-row{
   display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;
@@ -407,20 +345,11 @@ nav a:hover::after{width:100%}
   background:#fff;font-weight:800;cursor:pointer;color:var(--navy);
 }
 
-.credentials-list{
-  display:grid;
-  gap:10px;
-  margin-top:12px;
-}
+.credentials-list{display:grid;gap:10px;margin-top:12px}
 .credential-item{
-  background:var(--bg);
-  border:1px solid var(--line);
-  border-right:4px solid var(--gold);
-  border-radius:12px;
-  padding:12px 14px;
-  font-size:13px;
-  font-weight:700;
-  color:var(--navy);
+  background:var(--bg);border:1px solid var(--line);
+  border-right:4px solid var(--gold);border-radius:12px;
+  padding:12px 14px;font-size:13px;font-weight:700;color:var(--navy);
 }
 
 footer{
@@ -564,7 +493,7 @@ footer{
         </span>
       </button>
 
-      <div class="owner-badge" onclick="openModal('credentialsModal')" style="cursor:pointer;">
+      <div class="owner-badge" onclick="openModal('credentialsModal')">
         <img src="image_generation_content/5799653067787016455" alt="سامي المرضي">
         <span>سامي المرضي</span>
       </div>
@@ -601,31 +530,16 @@ footer{
       </div>
 
       <div class="corner-profile-card">
-        <div class="corner-top">
-          <div class="corner-info">
+        <div class="corner-header">
+          <div>
             <span class="kicker">الاستشارات الإدارية</span>
             <h3>سامي المرضي</h3>
-            <p>خبرة في أنظمة الموارد البشرية الحديثة أكثر من 25 سنة مهتم بتطوير وتدريب موظفي الموارد البشرية</p>
           </div>
-
-          <div class="portrait-side">
-            <div class="portrait-frame">
-              <img src="image_generation_content/5799653067787016455" alt="سامي المرضي">
-            </div>
-            <div class="barcode-slot">
-              <span>باركود</span>
-              <span>FL-609311436</span>
-            </div>
+          <div class="portrait-frame">
+            <img src="image_generation_content/5799653067787016455" alt="سامي المرضي">
           </div>
         </div>
-
-        <div class="barcode-below">
-          <div>
-            <strong>مساحة باركود التحقق والوصول</strong>
-            <small>الرقم المرجعي: FL-609311436</small>
-          </div>
-          <div class="qr-box">BARCODE</div>
-        </div>
+        <p>خبرة في أنظمة الموارد البشرية الحديثة أكثر من 25 سنة مهتم بتطوير وتدريب موظفي الموارد البشرية</p>
       </div>
     </div>
   </section>
