@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>استشارات إدارية | الموارد البشرية الحديثة</title>
+<title>سامي المرضي مساعد اداري</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -17,7 +17,6 @@
   --line:rgba(15,23,42,0.12);
   --line-soft:rgba(15,23,42,0.08);
   --navy:#0f2942;
-  --navy-2:#19395a;
   --gold:#b48a3c;
   --gold-bright:#cfa349;
   --gold-ink:#ffffff;
@@ -92,50 +91,49 @@ nav a:hover{color:var(--navy)}
   order:3;
   display:flex;
   align-items:center;
-  gap:12px;
+  gap:10px;
+  flex-wrap:wrap;
 }
-.logo-btn{
+
+.owner-trigger{
   border:0;
-  padding:0;
   background:transparent;
+  padding:4px 6px;
+  border-radius:12px;
   cursor:pointer;
-  display:flex;
-  align-items:center;
-  gap:12px;
   text-align:right;
+  transition:background .18s ease;
 }
-.logo-frame{
-  width:56px;height:56px;flex-shrink:0;
-  border-radius:16px;
-  overflow:hidden;
-  border:1.5px solid var(--gold);
-  background:linear-gradient(145deg,#0f2942,#1b3f63);
-  display:grid;
-  place-items:center;
-  box-shadow:0 8px 20px rgba(15,41,66,0.16);
+.owner-trigger:hover{background:var(--surface-2)}
+.owner-trigger strong{
+  display:block;
+  font-size:15px;
+  font-weight:900;
+  color:var(--navy);
+  line-height:1.25;
 }
-.logo-frame svg{width:100%;height:100%;display:block}
+.owner-trigger small{
+  display:block;
+  font-size:11px;
+  color:var(--muted);
+}
 
-.brand-text strong{display:block;font-size:15px;font-weight:900;color:var(--navy);line-height:1.25}
-.brand-text .ref-no{
-  display:inline-block;font-size:11px;font-weight:800;
-  color:#8f6923;background:#fef9ec;
-  border:1px solid rgba(180,138,60,0.4);
-  padding:1px 8px;border-radius:6px;margin-top:2px;
-}
-.brand-text small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
-
-.owner-badge{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  background:var(--surface-2);
-  border:1px solid var(--line);
-  padding:6px 12px;
-  border-radius:999px;
+.ref-trigger{
+  border:1px solid rgba(180,138,60,0.45);
+  background:#fef9ec;
+  color:#8f6923;
+  font-size:12px;
+  font-weight:900;
+  padding:5px 11px;
+  border-radius:9px;
   cursor:pointer;
+  transition:all .18s ease;
 }
-.owner-badge span{font-size:12px;font-weight:800;color:var(--navy)}
+.ref-trigger:hover{
+  background:var(--navy);
+  color:#f3d58d;
+  border-color:var(--navy);
+}
 
 .btn{
   border:0;border-radius:12px;padding:10px 15px;
@@ -175,46 +173,24 @@ nav a:hover{color:var(--navy)}
 
 .hero{
   background:linear-gradient(135deg,#ffffff 0%,#f1f5f9 100%);
-  padding:64px 6%;
+  padding:60px 6%;
   border-bottom:1px solid var(--line);
 }
-.hero-inner{
-  max-width:960px;margin:auto;
-}
+.hero-inner{max-width:980px;margin:auto}
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;
   padding:6px 14px;border-radius:999px;
   background:#fef9ec;border:1px solid rgba(180,138,60,0.35);
   color:#8f6923;font-size:12px;font-weight:800;
+  cursor:pointer;
 }
 .hero h1{
-  font-size:clamp(28px,4vw,44px);
+  font-size:clamp(28px,4vw,42px);
   font-weight:900;line-height:1.35;
   margin:14px 0 12px;color:var(--navy);
 }
-.hero p.lead{color:var(--muted);font-size:15px;margin:0 0 22px;max-width:680px}
-.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
-
-.gov-options-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-}
-.gov-option-card{
-  background:#ffffff;
-  border:1px solid var(--line);
-  border-right:4px solid var(--gold);
-  border-radius:14px;
-  padding:14px;
-  text-align:right;
-  cursor:pointer;
-  box-shadow:var(--shadow);
-  transition:transform .18s ease,border-color .2s ease;
-  display:flex;flex-direction:column;gap:4px;
-}
-.gov-option-card:hover{transform:translateY(-2px);border-color:var(--gold)}
-.gov-option-card small{color:#8f6923;font-weight:800;font-size:11px}
-.gov-option-card b{color:var(--navy);font-size:13.5px}
+.hero p.lead{color:var(--muted);font-size:15px;margin:0 0 22px;max-width:700px}
+.hero-buttons{display:flex;gap:10px;flex-wrap:wrap}
 
 .wrap{max-width:1180px;margin:auto;padding:56px 24px}
 .section-head{
@@ -233,22 +209,12 @@ nav a:hover{color:var(--navy)}
   transition:transform .18s ease,border-color .2s ease;
 }
 .card:hover{transform:translateY(-2px);border-color:var(--gold)}
-.service-card{border-top:3px solid var(--navy)}
-.card-top-row{
-  display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;
-}
 .card-badge{
-  font-size:11px;font-weight:700;color:var(--navy);
+  display:inline-block;font-size:11px;font-weight:700;color:var(--navy);
   background:var(--surface-2);border:1px solid var(--line);
-  padding:4px 10px;border-radius:999px;
+  padding:4px 10px;border-radius:999px;margin-bottom:12px;
 }
-.stock-badge{
-  font-size:11px;font-weight:800;color:#166534;
-  background:#dcfce7;padding:4px 10px;border-radius:999px;
-}
-.stock-badge.out{color:#991b1b;background:#fee2e2}
 .card h3{margin:0 0 8px;font-size:18px;font-weight:800;color:var(--navy)}
-.card p{margin:0 0 16px;font-size:13.5px;color:var(--muted)}
 .price{font-size:17px;font-weight:900;color:#8f6923;margin-bottom:14px}
 .product-actions{display:grid;gap:8px}
 
@@ -295,7 +261,7 @@ nav a:hover{color:var(--navy)}
 .invoice-banner strong{color:var(--navy);display:block;font-size:15px}
 .invoice-banner span{color:#8f6923;font-weight:800;font-size:16px}
 
-.cart-list{display:grid;gap:10px;margin:14px 0;max-height:300px;overflow-y:auto}
+.cart-list{display:grid;gap:10px;margin:14px 0;max-height:280px;overflow-y:auto}
 .cart-item{
   background:var(--bg);border:1px solid var(--line);border-radius:14px;
   padding:12px 14px;display:flex;justify-content:space-between;
@@ -303,21 +269,22 @@ nav a:hover{color:var(--navy)}
 }
 .cart-item strong{color:var(--navy);display:block;font-size:14px}
 .cart-item small{color:#8f6923;font-weight:700;font-size:12px}
-.qty-controls{display:flex;align-items:center;gap:6px}
-.qty-btn{
-  width:28px;height:28px;border-radius:8px;border:1px solid var(--line);
-  background:#fff;font-weight:800;cursor:pointer;color:var(--navy);
-}
 
-.credentials-list{display:grid;gap:10px;margin-top:12px}
-.credential-item{
-  background:var(--bg);border:1px solid var(--line);
-  border-right:4px solid var(--gold);border-radius:12px;
-  padding:12px 14px;font-size:13px;font-weight:700;color:var(--navy);
+.info-box{
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-right:4px solid var(--gold);
+  border-radius:14px;
+  padding:16px;
+  font-size:14px;
+  color:var(--navy);
+  font-weight:700;
+  line-height:1.85;
+  margin-top:12px;
 }
 
 footer{
-  background:var(--navy);color:#cbd5e1;padding:44px 6% 24px;
+  background:var(--navy);color:#cbd5e1;padding:38px 6% 22px;
 }
 .foot-grid{
   max-width:1180px;margin:auto;
@@ -327,7 +294,7 @@ footer{
 .foot-grid p,.foot-grid a{font-size:13px;color:#cbd5e1;margin:6px 0}
 .foot-grid a:hover{color:#f3d58d}
 .copyright{
-  max-width:1180px;margin:28px auto 0;padding-top:18px;
+  max-width:1180px;margin:24px auto 0;padding-top:16px;
   border-top:1px solid rgba(255,255,255,0.12);
   font-size:12px;color:#94a3b8;text-align:center;
 }
@@ -410,19 +377,18 @@ footer{
 .table tr:last-child td{border-bottom:0}
 .badge-ok{background:#dcfce7;color:#166534;padding:4px 10px;border-radius:999px;font-weight:700;font-size:11.5px}
 .badge-paid{background:#fef3c7;color:#92400e;padding:4px 10px;border-radius:999px;font-weight:700;font-size:11.5px}
-.badge-done{background:#dbeafe;color:#1e40af;padding:4px 10px;border-radius:999px;font-weight:700;font-size:11.5px}
 .muted{color:var(--muted);font-size:13px}
 .err-text{color:var(--danger);font-size:12px;font-weight:700;display:none;margin-top:4px}
 
 @media(max-width:980px){
-  .grid,.gov-options-grid{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:760px){
   nav{display:none}
-  .grid,.foot-grid,.row-2,.gov-options-grid{grid-template-columns:1fr}
-  .hero{padding:52px 5%}
+  .grid,.foot-grid,.row-2{grid-template-columns:1fr}
+  .hero{padding:48px 5%}
   header{padding:12px 4%}
-  .brand-text strong{font-size:13px}
+  .owner-trigger strong{font-size:13px}
   .btn{padding:9px 13px;font-size:12px}
 }
 </style>
@@ -431,8 +397,8 @@ footer{
 
 <div id="store">
   <div class="top-strip">
-    <span><strong>استشارات إدارية</strong> · سامي المرضي · السجل: <strong>FL-609311436</strong></span>
-    <span>بوابة الخدمات والاعتمادات المؤسسية</span>
+    <span><strong>سامي المرضي مساعد اداري</strong> · السجل: <strong>FL-609311436</strong></span>
+    <span>منصة الخدمات والطلبات الإلكترونية</span>
   </div>
 
   <header>
@@ -450,57 +416,31 @@ footer{
     <nav>
       <a href="#home">الرئيسية</a>
       <a href="#shop">المتجر</a>
-      <a href="#services">خدماتنا</a>
       <a href="#custom-request">طلب منتج</a>
     </nav>
 
     <div class="brand-group">
-      <button type="button" class="logo-btn" onclick="openModal('credentialsModal')" title="عرض الاعتمادات والشهادات">
-        <span class="logo-frame">
-          <svg viewBox="0 0 64 64" aria-hidden="true">
-            <rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#cfa349" stroke-width="2"/>
-            <path d="M18 22h28M32 22v22M20 44h24" stroke="#f3d58d" stroke-width="2.2" stroke-linecap="round"/>
-            <text x="32" y="38" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-size="14" font-weight="900">SM</text>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <strong>سامي المرضي · استشارات إدارية</strong>
-          <span class="ref-no">FL-609311436</span>
-          <small>اضغط لعرض الاعتمادات والشهادات</small>
-        </span>
+      <button type="button" class="owner-trigger" onclick="openModal('aboutModal')" title="عرض نبذة الخبرة">
+        <strong>سامي المرضي مساعد اداري</strong>
+        <small>اضغط لعرض نبذة الخبرة</small>
       </button>
 
-      <div class="owner-badge" onclick="openModal('credentialsModal')">
-        <span>الاعتمادات والشهادات</span>
-      </div>
+      <button type="button" class="ref-trigger" onclick="openModal('certModal')" title="عرض صورة الوثيقة FL-609311436">
+        FL-609311436
+      </button>
     </div>
   </header>
 
   <section class="hero" id="home">
     <div class="hero-inner">
-      <span class="eyebrow">منصة رسمية معتمدة · FL-609311436</span>
-      <h1>الاستشارات الإدارية وتطوير الموارد البشرية</h1>
-      <p class="lead">خدمات مهنية وهياكل تنظيمية وأنظمة موارد بشرية وفق معايير الجودة والاعتماد المؤسسي.</p>
+      <button type="button" class="eyebrow" onclick="openModal('certModal')">الوثيقة المعتمدة · FL-609311436</button>
+      <h1>سامي المرضي مساعد اداري</h1>
+      <p class="lead">تصفح المنتجات، أضف إلى سلة الطلبات، وتابع تحديد المبلغ وإتمام الدفع الإلكتروني برمز تحقق.</p>
 
       <div class="hero-buttons">
         <a class="btn navy-btn" href="#shop">المتجر والمنتجات</a>
-        <button type="button" class="btn outline" onclick="openModal('credentialsModal')">الاعتمادات والشهادات</button>
-        <button type="button" class="btn gold" onclick="openPayInvoiceModal()">الدفع الإلكتروني</button>
-      </div>
-
-      <div class="gov-options-grid">
-        <button type="button" class="gov-option-card" onclick="openModal('credentialsModal')">
-          <small>01 · الاعتمادات</small>
-          <b>الشهادات والزمالات الدولية</b>
-        </button>
-        <a href="#shop" class="gov-option-card">
-          <small>02 · المتجر</small>
-          <b>المنتجات والأنظمة المعتمدة</b>
-        </a>
-        <a href="#custom-request" class="gov-option-card">
-          <small>03 · الطلبات</small>
-          <b>تقديم طلب منتج وملف PDF</b>
-        </a>
+        <a class="btn outline" href="#custom-request">طلب منتج</a>
+        <button type="button" class="btn gold" onclick="openCartModal()">سلة الطلبات والدفع</button>
       </div>
     </div>
   </section>
@@ -508,21 +448,15 @@ footer{
   <div class="wrap" style="padding-bottom:0;">
     <div id="employeeSection" class="staff-panel">
       <h3>إضافة منتج جديد إلى المتجر</h3>
-      <p class="muted">أدخل اسم المنتج وسعره والعدد المتوفر ليظهر مباشرة في المتجر.</p>
+      <p class="muted">أدخل اسم المنتج وسعره ليظهر مباشرة في المتجر.</p>
       <form onsubmit="addStoreProduct(event)" style="display:grid;gap:10px;margin-top:12px;">
         <div class="field">
           <label>المنتج :</label>
           <input id="pName" required placeholder="مثال: دليل إجراءات الموارد البشرية">
         </div>
-        <div class="row-2">
-          <div class="field" style="margin:0;">
-            <label>السعر :</label>
-            <input id="pPrice" required placeholder="مثال: 1200 ر.س">
-          </div>
-          <div class="field" style="margin:0;">
-            <label>عدد المنتج :</label>
-            <input id="pQty" type="number" min="1" required placeholder="مثال: 10">
-          </div>
+        <div class="field">
+          <label>السعر :</label>
+          <input id="pPrice" required placeholder="مثال: 1200 ر.س">
         </div>
         <button class="btn gold" type="submit" style="margin-top:6px;">نشر المنتج في المتجر</button>
       </form>
@@ -530,7 +464,7 @@ footer{
 
     <div id="staffOrdersPanel" class="staff-panel">
       <h3>طلبات المنتجات الواردة</h3>
-      <p class="muted">متابعة الطلبات وفتح شات مع إرسال الملفات أو استلام الخدمة وتسجيل اسم المستلم.</p>
+      <p class="muted">تحديد مبلغ الطلب أو فتح شات وإرسال الملفات.</p>
       <div class="table-wrap" style="margin-top:14px;">
         <table class="table">
           <thead>
@@ -539,12 +473,11 @@ footer{
               <th>المبلغ المحدد</th>
               <th>ملف PDF</th>
               <th>الحالة</th>
-              <th>مستلم الخدمة</th>
               <th>الإجراءات</th>
             </tr>
           </thead>
           <tbody id="staffCustomOrders">
-            <tr><td colspan="6">لا توجد طلبات منتجات</td></tr>
+            <tr><td colspan="5">لا توجد طلبات منتجات</td></tr>
           </tbody>
         </table>
       </div>
@@ -556,50 +489,16 @@ footer{
       <div>
         <span class="tag">المتجر</span>
         <h2>المنتجات المعروضة</h2>
-        <p>أضف المنتجات إلى سلة الطلبات أو أتمم الدفع الإلكتروني للفواتير المعتمدة.</p>
+        <p>أضف المنتجات إلى سلة الطلبات لإرسالها وتحديد مبلغها ثم الدفع الإلكتروني.</p>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <button type="button" class="btn navy-btn" onclick="openCartModal()">🛒 سلة الطلبات (<span id="shopCartCount">0</span>)</button>
-        <button type="button" class="btn outline" onclick="openCardModal()">💳 البطاقة المحفوظة</button>
-        <button type="button" class="btn gold" onclick="openPayInvoiceModal()">إتمام الدفع برمز تحقق</button>
+        <button type="button" class="btn outline" onclick="openCardModal()">💳 إضافة البطاقة</button>
       </div>
     </div>
     <div class="grid" id="productsGrid">
       <div class="empty-box">
         <p class="muted" style="margin:0;">لا توجد منتجات معروضة حالياً في المتجر.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap" id="services">
-    <div class="section-head">
-      <div>
-        <span class="tag">الخدمات</span>
-        <h2>خدمات تدعم نمو منشأتك</h2>
-        <p>حلول استشارية وتنظيمية لتطوير الأداء المؤسسي.</p>
-      </div>
-    </div>
-    <div class="grid">
-      <div class="card service-card">
-        <div>
-          <span class="card-badge">الخدمة 01</span>
-          <h3>الاستشارات الإدارية</h3>
-          <p>تحليل الوضع الحالي، وتطوير الهياكل التنظيمية، وتحسين الإجراءات وآليات العمل.</p>
-        </div>
-      </div>
-      <div class="card service-card">
-        <div>
-          <span class="card-badge">الخدمة 02</span>
-          <h3>أنظمة الموارد البشرية</h3>
-          <p>تأسيس السياسات واللوائح والنماذج ومسارات العمل وفق احتياج المنشأة.</p>
-        </div>
-      </div>
-      <div class="card service-card">
-        <div>
-          <span class="card-badge">الخدمة 03</span>
-          <h3>الاعتمادات والزمالات</h3>
-          <p>اعتمادات مهنية ودولية في تطوير الموارد البشرية والقيادة المؤسسية.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -628,33 +527,21 @@ footer{
   <footer>
     <div class="foot-grid">
       <div>
-        <div class="brand-group" style="margin-bottom:10px;">
-          <span class="logo-frame" style="width:50px;height:50px;">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#cfa349" stroke-width="2"/>
-              <text x="32" y="38" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-size="14" font-weight="900">SM</text>
-            </svg>
-          </span>
-          <span class="brand-text">
-            <strong style="color:#fff;">سامي المرضي · استشارات إدارية</strong>
-            <span class="ref-no">FL-609311436</span>
-          </span>
-        </div>
-        <p>خبرة في أنظمة الموارد البشرية الحديثة أكثر من 25 سنة مهتم بتطوير وتدريب موظفي الموارد البشرية</p>
+        <strong style="color:#fff;">سامي المرضي مساعد اداري</strong>
+        <p>الرقم المرجعي: FL-609311436</p>
       </div>
       <div>
         <strong>روابط سريعة</strong>
         <p><a href="#shop">المتجر</a></p>
-        <p><a href="#services">خدماتنا</a></p>
         <p><a href="#custom-request">طلب منتج</a></p>
       </div>
       <div>
         <strong>البيانات الرسمية</strong>
-        <p>المالك: سامي المرضي</p>
-        <p>الرقم المرجعي: FL-609311436</p>
+        <p>الاسم: سامي المرضي</p>
+        <p>الرقم: FL-609311436</p>
       </div>
     </div>
-    <div class="copyright">© 2026 جميع الحقوق محفوظة · سامي المرضي · FL-609311436</div>
+    <div class="copyright">© 2026 جميع الحقوق محفوظة · سامي المرضي مساعد اداري · FL-609311436</div>
   </footer>
 </div>
 
@@ -673,12 +560,11 @@ footer{
             <th>ملف PDF</th>
             <th>المبلغ المحدد</th>
             <th>الحالة</th>
-            <th>مستلم الخدمة</th>
             <th>الإجراءات</th>
           </tr>
         </thead>
         <tbody id="adminCustomOrders">
-          <tr><td colspan="6">لا توجد طلبات منتجات</td></tr>
+          <tr><td colspan="5">لا توجد طلبات منتجات</td></tr>
         </tbody>
       </table>
     </div>
@@ -687,31 +573,40 @@ footer{
     <div class="table-wrap">
       <table class="table">
         <thead>
-          <tr><th>المنتج</th><th>السعر</th><th>العدد المتوفر</th><th>إجراء</th></tr>
+          <tr><th>المنتج</th><th>السعر</th><th>إجراء</th></tr>
         </thead>
         <tbody id="adminStoreProducts">
-          <tr><td colspan="4">لا توجد منتجات معروضة</td></tr>
+          <tr><td colspan="3">لا توجد منتجات معروضة</td></tr>
         </tbody>
       </table>
     </div>
   </div>
 </div>
 
-<div class="modal" id="credentialsModal" onclick="backdropClose(event, 'credentialsModal')">
+<div class="modal" id="aboutModal" onclick="backdropClose(event, 'aboutModal')">
   <div class="modal-box" onclick="event.stopPropagation()">
-    <button type="button" class="close" onclick="closeModal('credentialsModal')">إغلاق ✕</button>
-    <h2>الاعتمادات والشهادات الرسمية</h2>
-    <p class="muted">سامي المرضي · FL-609311436</p>
+    <button type="button" class="close" onclick="closeModal('aboutModal')">إغلاق ✕</button>
+    <h2>سامي المرضي مساعد اداري</h2>
+    <div class="info-box">
+      خبرة في أنظمة الموارد البشرية الحديثة أكثر من 25 سنة مهتم بتطوير وتدريب موظفي الموارد البشرية
+    </div>
+  </div>
+</div>
 
-    <div class="credentials-list">
-      <div class="credential-item">معتمد من وزارة الموارد البشرية والتنمية الإجتماعيه ( مساعد إداري )</div>
-      <div class="credential-item">حاصل على شهادة التميز كأفضل مشروع لتطوير الموظفين في إدارة الموارد البشرية</div>
-      <div class="credential-item">حاصل على الجائزة البلاتينية كأفضل قائد في مجال التطوير( Best Development Leader ) معتمد من إدارة الجودة العالمية (ICQ) والأكاديمية الدولية الأمريكية (AIA) (UMG)</div>
-      <div class="credential-item">حاصل على الزمالة المهنية للقادة المتميزين بالموارد البشرية</div>
-      <div class="credential-item">سفيراً معتمد من البورد الأمريكي للتحسين المستمر والتطوير المهني ورفاهية الموظفين</div>
-      <div class="credential-item">أخصائي الموارد البشرية الحديثة معتمد من البورد الأمريكي ومن إدارة الجودة العالمية (ICQ)</div>
-      <div class="credential-item">الإحترافيه في القيادة الأساسية معتمد من إدارة الجودة العالمية (ICQ) والمجلس الأمريكي لخبراء التنمية البشرية (HUDEX)</div>
-      <div class="credential-item">الرخصة المهنية لأخصائي الموارد البشرية الحديثة معتمد من إدارة الجودة العالمية (ICQ) والمجلس الأمريكي لخبراء التنمية البشرية (HUDEX) ومكتب أوتلوب للإستشارات الإدارية</div>
+<div class="modal" id="certModal" onclick="backdropClose(event, 'certModal')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button type="button" class="close" onclick="closeModal('certModal')">إغلاق ✕</button>
+    <h2>وثيقة العمل الحر · FL-609311436</h2>
+    <p class="muted">الاسم: سامي يحيى محمد المرصي · المهنة: المساعدة الإدارية</p>
+
+    <div id="certImageWrap" style="margin:12px 0;text-align:center;">
+      <img id="certImgPreview" src="" alt="صورة وثيقة FL-609311436" style="display:none;border-radius:14px;border:1px solid var(--line);max-height:420px;">
+      <p id="certEmptyMsg" class="muted">يمكنك إرفاق صورة الوثيقة هنا لحفظها وعرضها عند الضغط على FL-609311436.</p>
+    </div>
+
+    <div class="field">
+      <label>إرفاق / تحديث صورة الوثيقة :</label>
+      <input type="file" accept="image/*" onchange="saveCertImage(event)">
     </div>
   </div>
 </div>
@@ -720,16 +615,20 @@ footer{
   <div class="modal-box" onclick="event.stopPropagation()">
     <button type="button" class="close" onclick="closeModal('cartModal')">إغلاق ✕</button>
     <h2>🛒 سلة الطلبات</h2>
-    <p class="muted">راجع المنتجات المضافة وأرسل طلبك ليتم اعتماده من الإدارة.</p>
+    <p class="muted">أرسل سلة الطلبات لتحديد مبلغها، أو أتمم الدفع للطلبات المحددة المبلغ.</p>
 
     <div id="cartItemsContainer" class="cart-list"></div>
 
-    <div id="cartSummaryBox" style="display:none;border-top:1px solid var(--line);padding-top:14px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-        <span style="font-weight:700;color:var(--navy);">إجمالي الأصناف:</span>
-        <strong id="cartTotalItems" style="color:#8f6923;">0</strong>
-      </div>
+    <div id="cartSubmitBox" style="display:none;margin-bottom:16px;">
       <button type="button" class="btn gold" style="width:100%;" onclick="submitCartOrder()">إرسال سلة الطلبات</button>
+    </div>
+
+    <div style="border-top:1px solid var(--line);padding-top:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <strong style="color:var(--navy);font-size:14px;">الطلبات المحددة المبلغ للدفع</strong>
+        <button type="button" class="btn outline" style="padding:6px 12px;font-size:12px;" onclick="openCardModal()">💳 إضافة / إدارة البطاقة</button>
+      </div>
+      <div id="cartPayableOrdersList" class="cart-list" style="margin-top:8px;"></div>
     </div>
   </div>
 </div>
@@ -847,7 +746,7 @@ footer{
     <h2>الدفع الإلكتروني</h2>
 
     <div class="invoice-banner">
-      <strong id="payOrderLabel">اختر الطلب المحدد من الإدارة</strong>
+      <strong id="payOrderLabel">اختر الطلب المحدد المبلغ</strong>
       <span id="payAmountDisplay">0 ر.س</span>
     </div>
 
@@ -948,6 +847,7 @@ let approvedStaff = safeGet('approved_staff', []);
 let currentUser = safeGet('current_user', null);
 let savedCard = safeGet('saved_payment_card', null);
 let cartItems = safeGet('order_cart', []);
+let certImageData = safeGet('cert_image_FL609311436', '');
 let tempAvatarData = '';
 let tempAuthPdfName = '';
 let tempAuthPdfData = '';
@@ -957,6 +857,32 @@ let selectedProvider = 'Google';
 let activeChatOrderIndex = null;
 
 document.getElementById('authPreview').src = DEFAULT_AVATAR;
+renderCertImage();
+
+function renderCertImage(){
+  const img = document.getElementById('certImgPreview');
+  const emptyMsg = document.getElementById('certEmptyMsg');
+  if(certImageData){
+    img.src = certImageData;
+    img.style.display = 'block';
+    emptyMsg.style.display = 'none';
+  } else {
+    img.style.display = 'none';
+    emptyMsg.style.display = 'block';
+  }
+}
+
+function saveCertImage(e){
+  const file = e.target.files && e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = function(ev){
+    certImageData = ev.target.result;
+    safeSet('cert_image_FL609311436', certImageData);
+    renderCertImage();
+  };
+  reader.readAsDataURL(file);
+}
 
 function openModal(id){
   if(id === 'auth'){
@@ -964,6 +890,9 @@ function openModal(id){
     if(sb) sb.style.display = 'none';
     document.getElementById('emailError').style.display = 'none';
     document.getElementById('passError').style.display = 'none';
+  }
+  if(id === 'certModal'){
+    renderCertImage();
   }
   document.getElementById(id).classList.add('show');
 }
@@ -1195,17 +1124,8 @@ function updateCartBadges(){
 function addToCart(productIndex){
   const p = products[productIndex];
   if(!p) return;
-  const available = Number(p.qty || 0);
-  if(available <= 0){
-    alert('نفدت الكمية المتوفرة من هذا المنتج.');
-    return;
-  }
   const existing = cartItems.find(c => c.productIndex === productIndex);
   if(existing){
-    if(existing.qty >= available){
-      alert('وصلت للحد الأقصى المتوفر من هذا المنتج (' + available + ').');
-      return;
-    }
     existing.qty += 1;
   } else {
     cartItems.push({
@@ -1225,17 +1145,8 @@ function openCartModal(){
   openModal('cartModal');
 }
 
-function changeCartQty(cartIdx, delta){
-  const item = cartItems[cartIdx];
-  if(!item) return;
-  const prod = products[item.productIndex];
-  const maxAvailable = prod ? Number(prod.qty || 0) : 99;
-  const nextQty = item.qty + delta;
-  if(nextQty <= 0){
-    cartItems.splice(cartIdx, 1);
-  } else if(nextQty <= maxAvailable){
-    item.qty = nextQty;
-  }
+function removeCartItem(cartIdx){
+  cartItems.splice(cartIdx, 1);
   safeSet('order_cart', cartItems);
   updateCartBadges();
   renderCartModal();
@@ -1243,42 +1154,55 @@ function changeCartQty(cartIdx, delta){
 
 function renderCartModal(){
   const container = document.getElementById('cartItemsContainer');
-  const summary = document.getElementById('cartSummaryBox');
-  if(!cartItems.length){
-    container.innerHTML = '<div class="muted" style="text-align:center;padding:24px 0;">سلة الطلبات فارغة حالياً.</div>';
-    summary.style.display = 'none';
-    return;
-  }
-  summary.style.display = 'block';
-  const totalCount = cartItems.reduce((s, it) => s + it.qty, 0);
-  document.getElementById('cartTotalItems').textContent = totalCount + ' منتج';
+  const submitBox = document.getElementById('cartSubmitBox');
+  const payableBox = document.getElementById('cartPayableOrdersList');
 
-  container.innerHTML = cartItems.map((it, idx) => `
-    <div class="cart-item">
-      <div>
-        <strong>${escapeHtml(it.name)}</strong>
-        <small>${escapeHtml(it.price)}</small>
+  if(!cartItems.length){
+    container.innerHTML = '<div class="muted" style="text-align:center;padding:16px 0;">سلة الطلبات فارغة حالياً.</div>';
+    submitBox.style.display = 'none';
+  } else {
+    submitBox.style.display = 'block';
+    container.innerHTML = cartItems.map((it, idx) => `
+      <div class="cart-item">
+        <div>
+          <strong>${escapeHtml(it.name)}</strong>
+          <small>${escapeHtml(it.price)}</small>
+        </div>
+        <button type="button" class="btn danger" style="padding:5px 10px;font-size:12px;" onclick="removeCartItem(${idx})">حذف</button>
       </div>
-      <div class="qty-controls">
-        <button type="button" class="qty-btn" onclick="changeCartQty(${idx}, -1)">-</button>
-        <span style="font-weight:800;min-width:22px;text-align:center;">${it.qty}</span>
-        <button type="button" class="qty-btn" onclick="changeCartQty(${idx}, 1)">+</button>
-      </div>
-    </div>
-  `).join('');
+    `).join('');
+  }
+
+  const pricedOrders = customOrders
+    .map((o, idx) => ({ o, idx }))
+    .filter(item => item.o.amount);
+
+  if(!pricedOrders.length){
+    payableBox.innerHTML = '<div class="muted" style="text-align:center;padding:12px 0;">لا توجد طلبات محددة المبلغ بعد.</div>';
+  } else {
+    payableBox.innerHTML = pricedOrders.map(item => {
+      const isPaid = item.o.status === 'مدفوع';
+      return `
+        <div class="cart-item">
+          <div>
+            <strong>${escapeHtml(item.o.product)}</strong>
+            <small>المبلغ المحدد: ${escapeHtml(item.o.amount)}</small>
+          </div>
+          ${
+            isPaid
+              ? '<span class="badge-paid">مدفوع</span>'
+              : `<button type="button" class="btn gold" style="padding:6px 12px;font-size:12px;" onclick="openPayInvoiceModal(${item.idx})">دفع برمز تحقق</button>`
+          }
+        </div>
+      `;
+    }).join('');
+  }
 }
 
 function submitCartOrder(){
   if(!cartItems.length) return;
   const requester = currentUser ? currentUser.name : 'زائر';
-  const itemsDesc = cartItems.map(it => `${it.name} (العدد: ${it.qty})`).join(' + ');
-
-  cartItems.forEach(it => {
-    if(products[it.productIndex]){
-      const currentQty = Number(products[it.productIndex].qty || 0);
-      products[it.productIndex].qty = Math.max(0, currentQty - it.qty);
-    }
-  });
+  const itemsDesc = cartItems.map(it => it.name).join(' + ');
 
   customOrders.push({
     product: `سلة طلبات: ${itemsDesc} (${requester})`,
@@ -1286,20 +1210,17 @@ function submitCartOrder(){
     pdfData: '',
     amount: '',
     status: 'قيد المراجعة',
-    receivedBy: '',
     chats: []
   });
 
   cartItems = [];
-  safeSet('store_products', products);
   safeSet('order_cart', cartItems);
   safeSet('custom_orders', customOrders);
 
   updateCartBadges();
-  renderProducts();
   renderStaffOrders();
   renderAdmin();
-  closeModal('cartModal');
+  renderCartModal();
   alert('تم إرسال سلة الطلبات بنجاح.');
 }
 
@@ -1371,10 +1292,10 @@ function removeSavedCard(){
 }
 
 function setOrderAmountByAdmin(index){
-  if(!currentUser || !currentUser.isAdmin) return;
+  if(!currentUser || (!currentUser.isStaff && !currentUser.isAdmin)) return;
   const order = customOrders[index];
   if(!order) return;
-  const val = prompt('أدخل المبلغ المحدد لهذا الطلب (مثال: 500 ر.س):', order.amount || '');
+  const val = prompt('حدد مبلغ الطلب (مثال: 500 ر.س):', order.amount || '');
   if(val === null) return;
   const cleanAmount = val.trim();
   if(!cleanAmount) return;
@@ -1383,11 +1304,12 @@ function setOrderAmountByAdmin(index){
   safeSet('custom_orders', customOrders);
   renderStaffOrders();
   renderAdmin();
+  renderCartModal();
 }
 
 function openPayInvoiceModal(preselectIndex){
   if(!savedCard){
-    alert('يرجى إضافة وحفظ البطاقة البنكية أولاً.');
+    alert('يرجى إضافة البطاقة أولاً.');
     openCardModal();
     return;
   }
@@ -1397,7 +1319,7 @@ function openPayInvoiceModal(preselectIndex){
     .filter(item => item.o.amount && item.o.status !== 'مدفوع');
 
   if(!payableOrders.length){
-    alert('لا توجد طلبات تم تحديد مبلغ لها من الإدارة بانتظار الدفع حالياً.');
+    alert('لا توجد طلبات محددة المبلغ بانتظار الدفع حالياً.');
     return;
   }
 
@@ -1444,15 +1366,15 @@ function completeElectronicPayment(e){
   closeModal('payModal');
   renderStaffOrders();
   renderAdmin();
-  alert('تم إتمام الدفع الإلكتروني بنجاح.');
+  renderCartModal();
+  alert('تم الدفع الإلكتروني بنجاح.');
 }
 
 function addStoreProduct(e){
   e.preventDefault();
   const name = document.getElementById('pName').value;
   const price = document.getElementById('pPrice').value;
-  const qty = Math.max(1, parseInt(document.getElementById('pQty').value, 10) || 1);
-  products.push({name, price, qty});
+  products.push({name, price});
   safeSet('store_products', products);
   alert('تم نشر المنتج بنجاح.');
   e.target.reset();
@@ -1466,27 +1388,20 @@ function renderProducts(){
     grid.innerHTML = '<div class="empty-box"><p class="muted" style="margin:0;">لا توجد منتجات معروضة حالياً في المتجر.</p></div>';
     return;
   }
-  grid.innerHTML = products.map((p, idx) => {
-    const qty = Number(p.qty !== undefined ? p.qty : 1);
-    const inStock = qty > 0;
-    return `
-      <div class="card">
-        <div>
-          <div class="card-top-row">
-            <span class="card-badge">منتج إداري</span>
-            <span class="stock-badge ${inStock ? '' : 'out'}">${inStock ? 'العدد المتوفر: ' + qty : 'نفدت الكمية'}</span>
-          </div>
-          <h3>${escapeHtml(p.name)}</h3>
-          <div class="price">${escapeHtml(p.price)}</div>
-        </div>
-        <div class="product-actions">
-          <button type="button" class="btn gold" style="width:100%;" ${inStock ? '' : 'disabled'} onclick="addToCart(${idx})">
-            🛒 إضافة إلى سلة الطلبات
-          </button>
-        </div>
+  grid.innerHTML = products.map((p, idx) => `
+    <div class="card">
+      <div>
+        <span class="card-badge">منتج</span>
+        <h3>${escapeHtml(p.name)}</h3>
+        <div class="price">${escapeHtml(p.price)}</div>
       </div>
-    `;
-  }).join('');
+      <div class="product-actions">
+        <button type="button" class="btn gold" style="width:100%;" onclick="addToCart(${idx})">
+          🛒 إضافة إلى سلة الطلبات
+        </button>
+      </div>
+    </div>
+  `).join('');
 }
 
 function submitCustomOrder(e){
@@ -1503,7 +1418,6 @@ function submitCustomOrder(e){
       pdfData: pdfData || '',
       amount: '',
       status: 'قيد المراجعة',
-      receivedBy: '',
       chats: []
     });
     safeSet('custom_orders', customOrders);
@@ -1532,7 +1446,6 @@ function renderPdfCell(order){
 }
 
 function renderStatusBadge(status){
-  if(status === 'تم استلام الخدمة') return `<span class="badge-done">${escapeHtml(status)}</span>`;
   if(status === 'مدفوع') return `<span class="badge-paid">${escapeHtml(status)}</span>`;
   return `<span class="badge-ok">${escapeHtml(status)}</span>`;
 }
@@ -1541,7 +1454,7 @@ function renderStaffOrders(){
   const tbody = document.getElementById('staffCustomOrders');
   if(!tbody) return;
   if(!customOrders.length){
-    tbody.innerHTML = '<tr><td colspan="6">لا توجد طلبات منتجات</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="5">لا توجد طلبات منتجات</td></tr>';
     return;
   }
   tbody.innerHTML = customOrders.map((o, i) => `
@@ -1550,23 +1463,12 @@ function renderStaffOrders(){
       <td>${o.amount ? '<strong>' + escapeHtml(o.amount) + '</strong>' : '<span class="muted">لم يُحدد</span>'}</td>
       <td>${renderPdfCell(o)}</td>
       <td>${renderStatusBadge(o.status)}</td>
-      <td>${o.receivedBy ? '<strong>' + escapeHtml(o.receivedBy) + '</strong>' : '<span class="muted">لم يُستلم بعد</span>'}</td>
       <td style="display:flex;gap:8px;flex-wrap:wrap;">
         <button type="button" class="btn navy-btn" style="padding:6px 12px;font-size:12px;" onclick="openOrderChat(${i})">صنع شات</button>
-        <button type="button" class="btn gold" style="padding:6px 12px;font-size:12px;" onclick="receiveService(${i})">استلام الخدمة</button>
+        <button type="button" class="btn gold" style="padding:6px 12px;font-size:12px;" onclick="setOrderAmountByAdmin(${i})">حدد مبلغ الطلب</button>
       </td>
     </tr>
   `).join('');
-}
-
-function receiveService(index){
-  if(!currentUser || (!currentUser.isStaff && !currentUser.isAdmin)) return;
-  if(!customOrders[index]) return;
-  customOrders[index].status = 'تم استلام الخدمة';
-  customOrders[index].receivedBy = currentUser.name;
-  safeSet('custom_orders', customOrders);
-  renderStaffOrders();
-  renderAdmin();
 }
 
 function openOrderChat(index){
@@ -1659,6 +1561,7 @@ function deleteCustomOrder(index){
   safeSet('custom_orders', customOrders);
   renderStaffOrders();
   renderAdmin();
+  renderCartModal();
 }
 
 function deleteStoreProduct(index){
@@ -1676,24 +1579,21 @@ function renderAdmin(){
       <td>${renderPdfCell(o)}</td>
       <td>${o.amount ? '<strong>' + escapeHtml(o.amount) + '</strong>' : '<span class="muted">غير محدد</span>'}</td>
       <td>${renderStatusBadge(o.status)}</td>
-      <td>${o.receivedBy ? '<strong>' + escapeHtml(o.receivedBy) + '</strong>' : '<span class="muted">لم يُستلم بعد</span>'}</td>
       <td style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button type="button" class="btn gold" style="padding:5px 10px;font-size:11.5px;" onclick="setOrderAmountByAdmin(${i})">تحديد المبلغ</button>
+        <button type="button" class="btn gold" style="padding:5px 10px;font-size:11.5px;" onclick="setOrderAmountByAdmin(${i})">حدد مبلغ الطلب</button>
         <button type="button" class="btn navy-btn" style="padding:5px 10px;font-size:11.5px;" onclick="openOrderChat(${i})">صنع شات</button>
-        <button type="button" class="btn outline" style="padding:5px 10px;font-size:11.5px;" onclick="receiveService(${i})">استلام الخدمة</button>
         <button type="button" class="btn danger" style="padding:5px 10px;font-size:11.5px;" onclick="deleteCustomOrder(${i})">حذف</button>
       </td>
     </tr>
-  `).join('') : '<tr><td colspan="6">لا توجد طلبات منتجات</td></tr>';
+  `).join('') : '<tr><td colspan="5">لا توجد طلبات منتجات</td></tr>';
 
   document.getElementById('adminStoreProducts').innerHTML = products.length ? products.map((p, i) => `
     <tr>
       <td>${escapeHtml(p.name)}</td>
       <td>${escapeHtml(p.price)}</td>
-      <td>${escapeHtml(p.qty !== undefined ? p.qty : 1)}</td>
       <td><button type="button" class="btn danger" style="padding:6px 12px;font-size:12px;" onclick="deleteStoreProduct(${i})">حذف</button></td>
     </tr>
-  `).join('') : '<tr><td colspan="4">لا توجد منتجات معروضة حالياً</td></tr>';
+  `).join('') : '<tr><td colspan="3">لا توجد منتجات معروضة حالياً</td></tr>';
 }
 
 function escapeHtml(s){
